@@ -63,9 +63,7 @@
         "SorTV.md",
         "MoldovaTV.md"
       ],
-      "exclude": [
-        "RadioMoldovaMuzical.md"
-      ]
+      "exclude": []
     },
     {
       "id": "be",
@@ -102,10 +100,8 @@
         "BelRTL.be",
         "CanalZoom.be",
         "LaTrois.be",
-        "LaUne.be",
         "RTLTVI.be",
-        "RadioContact.be",
-        "Tipik.be"
+        "RadioContact.be"
       ],
       "_note": "RTBF/RTL nu au stream-uri deschise (Auvio/RTL Play cu cont + DRM); adresele din iptv-org erau retransmisii expirate"
     },
