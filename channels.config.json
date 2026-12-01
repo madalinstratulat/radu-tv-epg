@@ -10,6 +10,7 @@
         "NationalTV2.ro",
         "Prima4K.ro",
         "RadioRomaniaAntenaSatelor.ro",
+        "RadioRomaniaIasi.ro",
         "RadioRomaniaResita.ro"
       ],
       "urls": {
@@ -99,7 +100,6 @@
         "BelRTL.be",
         "CanalZoom.be",
         "LaTrois.be",
-        "LaUne.be",
         "RTLTVI.be",
         "RadioContact.be"
       ],
@@ -190,7 +190,6 @@
         "15PlusMusic.ru",
         "Arktika24.ru",
         "Bashkortostan24.ru",
-        "Bollywood.ru",
         "Kavkaz24.ru",
         "Kino24.ru",
         "Patriot.ru",
