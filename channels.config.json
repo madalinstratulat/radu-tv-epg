@@ -7,10 +7,8 @@
       "exclude": [
         "E.ro",
         "FormulaAcademyAntenaPlay.ro",
-        "NationalTV2.ro",
         "Prima4K.ro",
         "RadioRomaniaAntenaSatelor.ro",
-        "RadioRomaniaIasi.ro",
         "RadioRomaniaResita.ro"
       ],
       "urls": {
@@ -96,7 +94,6 @@
         "Bruzz.be"
       ],
       "exclude": [
-        "BAMTV.be",
         "BelRTL.be",
         "CanalZoom.be",
         "LaTrois.be",
@@ -190,6 +187,7 @@
         "15PlusMusic.ru",
         "Arktika24.ru",
         "Bashkortostan24.ru",
+        "Bollywood.ru",
         "Kavkaz24.ru",
         "Kino24.ru",
         "Patriot.ru",
@@ -197,7 +195,6 @@
         "Samara24.ru",
         "Sibir24.ru",
         "Ural24.ru",
-        "Vostok24.ru",
         "Zapad24.ru",
         "alphaCinema.ru"
       ]
