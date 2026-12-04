@@ -5,10 +5,10 @@
       "name": "România",
       "country": "RO",
       "exclude": [
+        "AntenaSport.ro",
         "E.ro",
         "FormulaAcademyAntenaPlay.ro",
         "MISATV.ro",
-        "Nicktoons.ro",
         "Prima4K.ro",
         "RadioRomaniaAntenaSatelor.ro",
         "RadioRomaniaResita.ro"
