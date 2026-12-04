@@ -161,6 +161,16 @@ async function main() {
           url: r.url_resolved || r.url, alt: '', cat: 'radio', q: [r.codec, r.bitrate ? r.bitrate + 'k' : ''].filter(Boolean).join(' '), lang: LANG_BY_CC[st.cc] || '' });
       }
       fs.writeFileSync(radioCacheFile, JSON.stringify(radioCache));
+    } else if (g.from) {
+      // A subset of an earlier group: "pick" {id: url} keeps those channels on that address only (no fallback),
+      // "exceptNames" [names] keeps the rest as they are (radio ids change when radio-browser picks another entry).
+      const src = out.groups.find(x => x.id === g.from);
+      if (!src) throw new Error(g.id + ': group "' + g.from + '" must come earlier');
+      if (g.pick) for (const [id, url] of Object.entries(g.pick)) {
+        const c = src.channels.find(x => x.id === id);
+        if (c) items.push({ ...c, url, alt: '' }); else console.warn('  skip (not in ' + g.from + '): ' + id);
+      }
+      if (g.exceptNames) items = src.channels.filter(c => !g.exceptNames.includes(c.name)).map(c => ({ ...c }));
     } else if (g.channels) {
       for (const it of g.channels) {
         const spec = typeof it === 'string' ? { channel: it } : it;
@@ -194,6 +204,10 @@ async function main() {
     console.log(g.name + ': ' + items.length + ' canale');
   }
 
+  // Store-only groups (the public tier of the store app) go to channels-store.json, so the private apps never see them.
+  const storeIds = new Set(config.groups.filter(g => g.storeOnly).map(g => g.id));
+  fs.writeFileSync(path.join(ROOT, 'channels-store.json'), JSON.stringify({ ...out, defaultFavorites: [], groups: out.groups.filter(g => storeIds.has(g.id)) }));
+  out.groups = out.groups.filter(g => !storeIds.has(g.id));
   fs.writeFileSync(path.join(ROOT, 'channels.json'), JSON.stringify(out));
   fs.writeFileSync(path.join(CACHE, 'logos-wanted.json'), JSON.stringify(wanted));
   const missing = wanted.filter(w => !fs.existsSync(path.join(LOGO_DIR, w.file))).length;

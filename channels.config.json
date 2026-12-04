@@ -402,6 +402,43 @@
         "radio:961acccd-0601-11e8-ae97-52543be04c81",
         "radio:961d41f3-0601-11e8-ae97-52543be04c81"
       ]
+    },
+    {
+      "id": "free-news",
+      "name": "Știri",
+      "_note": "Public tier of the store app: only channels their broadcaster streams for free, on the broadcaster's own address (no fallback).",
+      "from": "news",
+      "pick": {
+        "EuronewsEnglish.fr": "https://cdn-euronews.akamaized.net/live/eds/euronews-en/25002/index.m3u8",
+        "EuronewsFrench.fr": "https://cdn-euronews.akamaized.net/live/eds/euronews-fr/25026/index.m3u8",
+        "France24.fr@English": "https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8",
+        "France24.fr@French": "https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8",
+        "DW.de@English": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8",
+        "TRTWorld.tr": "https://tv-trtworld.medya.trt.com.tr/master.m3u8"
+      },
+      "storeOnly": true
+    },
+    {
+      "id": "free-music",
+      "name": "Muzică",
+      "_note": "Public tier: broadcaster's own free stream.",
+      "from": "music",
+      "pick": {
+        "DeluxeMusic.de": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8"
+      },
+      "storeOnly": true
+    },
+    {
+      "id": "free-radio",
+      "name": "Radio",
+      "_note": "Public tier: stations' own streams. Out: Pro FM (third-party relay), Radio Romania Actualitati (bare IP), RTBF Pure (wrong stream).",
+      "from": "radio",
+      "exceptNames": [
+        "Pro FM",
+        "Radio Romania Actualitati",
+        "RTBF Pure"
+      ],
+      "storeOnly": true
     }
   ],
   "defaultFavorites": [
