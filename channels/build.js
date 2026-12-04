@@ -6,7 +6,7 @@ const fs = require('fs');
 const path = require('path');
 const https = require('https');
 const http = require('http');
-const RADIO_MIRRORS = ['at1', 'nl1', 'de1', 'fi1'].map(m => 'https://' + m + '.api.radio-browser.info/json/stations/search?');
+const RADIO_MIRRORS = ['de1', 'de2', 'at1', 'nl1', 'fi1'].map(m => 'https://' + m + '.api.radio-browser.info/json/stations/search?');
 const RADIO_UA = 'RaduTV/1.0 (personal webOS IPTV app)';
 
 const ROOT = path.join(__dirname, '..');
@@ -130,7 +130,10 @@ async function main() {
       for (const base of RADIO_MIRRORS) {
         try { list = JSON.parse(await download(base + q.toString())); break; } catch (e) { lastErr = e; }
       }
-      if (!list) throw lastErr;
+      if (!list) {
+        if (radioCache[key] !== undefined) { console.warn('  radio-browser unreachable, keeping cached: ' + key); return radioCache[key]; }
+        throw lastErr;
+      }
       radioCache[key] = list[0] || null;
     }
     return radioCache[key];
