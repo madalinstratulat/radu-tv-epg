@@ -7,6 +7,8 @@
       "exclude": [
         "E.ro",
         "FormulaAcademyAntenaPlay.ro",
+        "MISATV.ro",
+        "Nicktoons.ro",
         "Prima4K.ro",
         "RadioRomaniaAntenaSatelor.ro",
         "RadioRomaniaResita.ro"
@@ -185,17 +187,10 @@
       ],
       "exclude": [
         "15PlusMusic.ru",
-        "Arktika24.ru",
-        "Bashkortostan24.ru",
         "Bollywood.ru",
-        "Kavkaz24.ru",
         "Kino24.ru",
         "Patriot.ru",
         "RadioShanson.ru",
-        "Samara24.ru",
-        "Sibir24.ru",
-        "Ural24.ru",
-        "Zapad24.ru",
         "alphaCinema.ru"
       ]
     },
