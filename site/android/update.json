@@ -1,14 +1,14 @@
 {
   "stable": {
-    "versionCode": 22,
-    "versionName": "0.3.5",
-    "apk": "https://radu-tv.pages.dev/android/RaduTV-0.3.5.apk",
-    "notes": "Reîncarcă lista în Seriale, Setări derulabile"
+    "versionCode": 23,
+    "versionName": "0.4.0",
+    "apk": "https://radu-tv.pages.dev/android/RaduTV-0.4.0.apk",
+    "notes": "Canale alese de pe telefon, română/engleză, Biblioteca"
   },
   "test": {
-    "versionCode": 22,
-    "versionName": "0.3.5",
-    "apk": "https://radu-tv.pages.dev/android/RaduTV-0.3.5.apk",
-    "notes": "Reîncarcă lista în Seriale, Setări derulabile"
+    "versionCode": 23,
+    "versionName": "0.4.0",
+    "apk": "https://radu-tv.pages.dev/android/RaduTV-0.4.0.apk",
+    "notes": "Canale alese de pe telefon, română/engleză, Biblioteca"
   }
 }
