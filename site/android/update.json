@@ -1,14 +1,14 @@
 {
   "stable": {
-    "versionCode": 30,
-    "versionName": "0.5.3",
-    "apk": "https://radu-tv.pages.dev/android/RaduTV-0.5.3.apk",
-    "notes": "Nume de server scurte pe taburi"
+    "versionCode": 31,
+    "versionName": "0.5.4",
+    "apk": "https://radutv.pages.dev/android/RaduTV-0.5.4.apk",
+    "notes": "Twitch se verifică imediat, actualizări de pe radutv.pages.dev"
   },
   "test": {
-    "versionCode": 30,
-    "versionName": "0.5.3",
-    "apk": "https://radu-tv.pages.dev/android/RaduTV-0.5.3.apk",
-    "notes": "Nume de server scurte pe taburi"
+    "versionCode": 31,
+    "versionName": "0.5.4",
+    "apk": "https://radutv.pages.dev/android/RaduTV-0.5.4.apk",
+    "notes": "Twitch se verifică imediat, actualizări de pe radutv.pages.dev"
   }
 }
