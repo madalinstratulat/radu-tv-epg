@@ -1,14 +1,14 @@
 {
   "stable": {
-    "versionCode": 29,
-    "versionName": "0.5.2",
-    "apk": "https://radu-tv.pages.dev/android/RaduTV-0.5.2.apk",
-    "notes": "Biblioteca are ecranul ei în Setări"
+    "versionCode": 30,
+    "versionName": "0.5.3",
+    "apk": "https://radu-tv.pages.dev/android/RaduTV-0.5.3.apk",
+    "notes": "Nume de server scurte pe taburi"
   },
   "test": {
-    "versionCode": 29,
-    "versionName": "0.5.2",
-    "apk": "https://radu-tv.pages.dev/android/RaduTV-0.5.2.apk",
-    "notes": "Biblioteca are ecranul ei în Setări"
+    "versionCode": 30,
+    "versionName": "0.5.3",
+    "apk": "https://radu-tv.pages.dev/android/RaduTV-0.5.3.apk",
+    "notes": "Nume de server scurte pe taburi"
   }
 }
