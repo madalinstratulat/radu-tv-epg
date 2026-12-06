@@ -1,5 +1,5 @@
 {
-  "version": "0.1.1",
-  "exe": "https://radu-tv.pages.dev/windows/RaduTV-0.1.1.exe",
-  "notes": "Imagine mai clară, versiune pentru Mac, diagnosticare în radutv.log"
+  "version": "0.2.0",
+  "exe": "https://radu-tv.pages.dev/windows/RaduTV-0.2.0.exe",
+  "notes": "0.2.0: canale alese de pe telefon, RO/EN!"
 }
