@@ -5,12 +5,16 @@
       "name": "România",
       "country": "RO",
       "exclude": [
-        "AntenaSport.ro",
         "E.ro",
+        "Formula1AntenaPlay.ro",
+        "Formula2AntenaPlay.ro",
         "FormulaAcademyAntenaPlay.ro",
+        "MISATV.ro",
+        "NHLAntenaPlay.ro",
         "Prima4K.ro",
         "RadioRomaniaAntenaSatelor.ro",
-        "RadioRomaniaResita.ro"
+        "RadioRomaniaResita.ro",
+        "RepublikaNewsTV.ro"
       ],
       "urls": {
         "BollywoodClassic.ro": {
@@ -186,7 +190,6 @@
       ],
       "exclude": [
         "15PlusMusic.ru",
-        "A2.ru",
         "Kino24.ru",
         "Patriot.ru",
         "RadioShanson.ru",
