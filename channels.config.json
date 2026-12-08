@@ -9,12 +9,11 @@
         "Formula1AntenaPlay.ro",
         "Formula2AntenaPlay.ro",
         "FormulaAcademyAntenaPlay.ro",
-        "MISATV.ro",
+        "KanalD2.ro",
         "NHLAntenaPlay.ro",
         "Prima4K.ro",
         "RadioRomaniaAntenaSatelor.ro",
-        "RadioRomaniaResita.ro",
-        "RepublikaNewsTV.ro"
+        "RadioRomaniaResita.ro"
       ],
       "urls": {
         "BollywoodClassic.ro": {
@@ -191,8 +190,12 @@
       "exclude": [
         "15PlusMusic.ru",
         "Kino24.ru",
+        "Komedia.ru",
         "Patriot.ru",
         "RadioShanson.ru",
+        "STARTAir.ru",
+        "TNTInternational.ru",
+        "UDAR.ru",
         "alphaCinema.ru"
       ]
     },
