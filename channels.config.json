@@ -10,7 +10,6 @@
         "Formula2AntenaPlay.ro",
         "FormulaAcademyAntenaPlay.ro",
         "KanalD2.ro",
-        "NHLAntenaPlay.ro",
         "Prima4K.ro",
         "RadioRomaniaAntenaSatelor.ro",
         "RadioRomaniaResita.ro"
@@ -102,7 +101,8 @@
         "CanalZoom.be",
         "LaTrois.be",
         "RTLTVI.be",
-        "RadioContact.be"
+        "RadioContact.be",
+        "Tipik.be"
       ],
       "_note": "RTBF/RTL nu au stream-uri deschise (Auvio/RTL Play cu cont + DRM); adresele din iptv-org erau retransmisii expirate"
     },
@@ -189,6 +189,15 @@
       ],
       "exclude": [
         "15PlusMusic.ru",
+        "CityEdenBirmaPlay.ru",
+        "CityEdenClassicMusic.ru",
+        "CityEdenKinoArt.ru",
+        "CityEdenKinoDetektiv.ru",
+        "CityEdenKinoDrama.ru",
+        "CityEdenKinoFantastika.ru",
+        "CityEdenKinoKomediya.ru",
+        "CityEdenPlay.ru",
+        "CityEdenSirtakiTV.ru",
         "Kino24.ru",
         "Komedia.ru",
         "Patriot.ru",
