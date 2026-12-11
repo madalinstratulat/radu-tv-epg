@@ -9,10 +9,12 @@
         "Formula1AntenaPlay.ro",
         "Formula2AntenaPlay.ro",
         "FormulaAcademyAntenaPlay.ro",
+        "KanalD.ro",
         "KanalD2.ro",
         "Prima4K.ro",
         "RadioRomaniaAntenaSatelor.ro",
-        "RadioRomaniaResita.ro"
+        "RadioRomaniaResita.ro",
+        "SangeorzTV.ro"
       ],
       "urls": {
         "BollywoodClassic.ro": {
@@ -192,7 +194,6 @@
         "1HDMusicTelevision.ru",
         "Kino24.ru",
         "Komedia.ru",
-        "MuzykaKino.ru",
         "Patriot.ru",
         "RadioShanson.ru",
         "STARTAir.ru",
