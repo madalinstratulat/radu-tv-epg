@@ -13,11 +13,11 @@
         "KanalD.ro",
         "KanalD2.ro",
         "LightChannel.ro",
+        "NHLAntenaPlay.ro",
         "Prima4K.ro",
         "RadioRomaniaAntenaSatelor.ro",
         "RadioRomaniaOlteniaCraiova.ro",
-        "RadioRomaniaResita.ro",
-        "SangeorzTV.ro"
+        "RadioRomaniaResita.ro"
       ],
       "urls": {
         "BollywoodClassic.ro": {
@@ -197,7 +197,6 @@
         "1HDMusicTelevision.ru",
         "Kino24.ru",
         "Komedia.ru",
-        "MuzykaKino.ru",
         "Patriot.ru",
         "RadioShanson.ru",
         "STARTAir.ru",
