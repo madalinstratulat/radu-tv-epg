@@ -5,7 +5,6 @@
       "name": "România",
       "country": "RO",
       "exclude": [
-        "AntenaSport.ro",
         "E.ro",
         "Formula1AntenaPlay.ro",
         "Formula2AntenaPlay.ro",
