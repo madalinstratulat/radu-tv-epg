@@ -5,6 +5,10 @@
       "name": "România",
       "country": "RO",
       "exclude": [
+        "CineMaraton.ro",
+        "DigiAnimalWorld.ro",
+        "DigiLife.ro",
+        "DigiWorld.ro",
         "E.ro",
         "Formula1AntenaPlay.ro",
         "Formula2AntenaPlay.ro",
@@ -12,7 +16,10 @@
         "InformatiaTV.ro",
         "KanalD.ro",
         "KanalD2.ro",
+        "Nicktoons.ro",
         "Prima4K.ro",
+        "PrimaComedy.ro",
+        "ProCinema.ro",
         "RadioRomaniaOlteniaCraiova.ro",
         "RadioRomaniaResita.ro"
       ],
