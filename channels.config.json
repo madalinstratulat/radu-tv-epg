@@ -17,6 +17,7 @@
         "KanalD2.ro",
         "Prima4K.ro",
         "PrimaComedy.ro",
+        "RadioRomaniaOlteniaCraiova.ro",
         "RadioRomaniaResita.ro"
       ],
       "urls": {
@@ -106,8 +107,7 @@
         "CanalZoom.be",
         "LaTrois.be",
         "RTLTVI.be",
-        "RadioContact.be",
-        "Tipik.be"
+        "RadioContact.be"
       ],
       "_note": "RTBF/RTL nu au stream-uri deschise (Auvio/RTL Play cu cont + DRM); adresele din iptv-org erau retransmisii expirate"
     },
