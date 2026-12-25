@@ -17,6 +17,7 @@
         "KanalD2.ro",
         "Prima4K.ro",
         "PrimaComedy.ro",
+        "QubTV.ro",
         "RadioRomaniaResita.ro"
       ],
       "urls": {
@@ -194,12 +195,15 @@
       "exclude": [
         "15PlusMusic.ru",
         "1HDMusicTelevision.ru",
+        "GulliGirl.ru",
         "Kino24.ru",
         "Komedia.ru",
         "Patriot.ru",
         "RadioShanson.ru",
         "STARTAir.ru",
+        "TNT.ru",
         "TNTInternational.ru",
+        "TiJi.ru",
         "UDAR.ru",
         "alphaCinema.ru"
       ]
