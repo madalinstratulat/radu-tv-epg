@@ -15,12 +15,9 @@
         "InformatiaTV.ro",
         "KanalD.ro",
         "KanalD2.ro",
-        "KissTV.ro",
-        "MagicTV.ro",
         "Prima4K.ro",
         "PrimaComedy.ro",
-        "RadioRomaniaResita.ro",
-        "RockTV.ro"
+        "RadioRomaniaResita.ro"
       ],
       "urls": {
         "BollywoodClassic.ro": {
@@ -197,7 +194,6 @@
       "exclude": [
         "15PlusMusic.ru",
         "1HDMusicTelevision.ru",
-        "CityEdenKinoAction.ru",
         "GulliGirl.ru",
         "Kino24.ru",
         "Komedia.ru",
