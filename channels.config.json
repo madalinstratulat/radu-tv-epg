@@ -5,6 +5,7 @@
       "name": "România",
       "country": "RO",
       "exclude": [
+        "AntenaMonden.ro",
         "CineMaraton.ro",
         "DigiAnimalWorld.ro",
         "DigiLife.ro",
@@ -18,10 +19,13 @@
         "KanalD.ro",
         "KanalD2.ro",
         "MariaTV.ro",
+        "NBAAntenaPlay.ro",
+        "Nicktoons.ro",
         "Prima4K.ro",
         "PrimaComedy.ro",
         "PrimaSport5.ro",
         "PrimaTV.ro",
+        "RadioRomaniaAntenaSatelor.ro",
         "RadioRomaniaOlteniaCraiova.ro",
         "RadioRomaniaResita.ro"
       ],
@@ -200,6 +204,7 @@
       "exclude": [
         "15PlusMusic.ru",
         "1HDMusicTelevision.ru",
+        "Astrahan24.ru",
         "GulliGirl.ru",
         "Kino24.ru",
         "Komedia.ru",
